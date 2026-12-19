@@ -1,0 +1,127 @@
+/* ===== Variables de color y tipografía ===== */
+:root {
+  --color-fondo: #f4f7fa;
+  --color-principal: #0b2545;
+  --color-secundario: #e07a2f;
+  --color-texto: #1f2933;
+  --fuente-titulos: "Poppins", Arial, sans-serif;
+  --fuente-texto: "Open Sans", Arial, sans-serif;
+}
+
+body {
+  font-family: var(--fuente-texto);
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--fuente-titulos);
+  color: var(--color-principal);
+}
+
+/* ===== Encabezado y menú ===== */
+.encabezado-sitio {
+  background-color: var(--color-principal);
+  padding: 2rem 1rem;
+  border-bottom: 4px solid var(--color-secundario);
+}
+
+.encabezado-sitio h1,
+.encabezado-sitio p {
+  color: #ffffff;
+  margin-bottom: 0.25rem;
+}
+
+.menu-principal {
+  background-color: #123a6b;
+}
+
+.menu-principal .nav-link {
+  color: #ffffff;
+}
+
+.menu-principal .nav-link:hover,
+.menu-principal .nav-link:focus {
+  color: var(--color-secundario);
+}
+
+/* ===== Secciones ===== */
+section {
+  scroll-margin-top: 70px; /* evita que el menú tape el título al navegar */
+}
+
+.seccion-inicio {
+  background-color: #ffffff;
+  border-left: 6px solid var(--color-secundario);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.12);
+}
+
+.btn-principal {
+  background-color: var(--color-secundario);
+  border-color: var(--color-secundario);
+  color: #ffffff;
+  border-radius: 2rem;
+  padding: 0.6rem 1.6rem;
+}
+
+.btn-principal:hover {
+  background-color: #b85f1d;
+  border-color: #b85f1d;
+  color: #ffffff;
+}
+
+.imagen-proyecto {
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Tarjetas de servicios ===== */
+.tarjeta-servicio {
+  border: 0;
+  border-top: 4px solid var(--color-secundario);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-servicio:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== Video responsivo ===== */
+.video-proyecto iframe {
+  border: 0;
+  border-radius: 0.5rem;
+}
+
+/* ===== Aside ===== */
+.barra-lateral {
+  background-color: #ffffff;
+  border-left: 4px solid var(--color-secundario);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Pie de página ===== */
+.pie-sitio {
+  background-color: var(--color-principal);
+  color: #ffffff;
+}
+
+/* ===== Media query: pantallas pequeñas ===== */
+@media (max-width: 576px) {
+  .encabezado-sitio h1 {
+    font-size: 1.6rem;
+  }
+
+  .encabezado-sitio p {
+    font-size: 0.9rem;
+  }
+
+  .seccion-inicio .btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
